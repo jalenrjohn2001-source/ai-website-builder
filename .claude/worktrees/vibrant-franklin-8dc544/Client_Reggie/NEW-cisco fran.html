@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Cisco Fran Relocation | Relocate to Thailand With Confidence</title>
+<meta name="description" content="Veteran-led relocation consulting for Thailand and Pattaya. Visa guidance, housing support, and real local knowledge from someone who's lived it."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --navy: #0A1628;
+    --navy-mid: #112240;
+    --navy-light: #1a3358;
+    --gold: #C9A84C;
+    --gold-light: #E2C47A;
+    --gold-dim: #8a6f30;
+    --teal: #1A9B8A;
+    --teal-light: #22c4b0;
+    --cream: #F5F0E8;
+    --cream-dark: #EDE7D9;
+    --white: #FFFFFF;
+    --text-dark: #1a1a2e;
+    --text-mid: #4a5568;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+  /* ── NOISE TEXTURE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.4;
+  }
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(10, 22, 40, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+  }
+  .nav-logo {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .nav-logo-diamond {
+    width: 32px; height: 32px;
+    background: var(--gold);
+    transform: rotate(45deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .nav-logo-diamond span {
+    transform: rotate(-45deg);
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    font-weight: 900;
+    color: var(--navy);
+  }
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(245,240,232,0.75);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold);
+    color: var(--navy) !important;
+    padding: 0.5rem 1.2rem;
+    font-weight: 700 !important;
+    letter-spacing: 0.06em !important;
+    transition: background 0.3s !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    background: var(--navy);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 60% 40%, rgba(26,155,138,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 80% at 20% 80%, rgba(201,168,76,0.08) 0%, transparent 50%),
+      linear-gradient(160deg, #0A1628 0%, #112240 50%, #0d1f3c 100%);
+  }
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 900px;
+    padding: 0 2rem;
+    padding-top: 70px;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.8rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.2s forwards;
+  }
+  .hero-eyebrow::before, .hero-eyebrow::after {
+    content: '';
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.6;
+  }
+  .hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--cream);
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.4s forwards;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: 1.1em;
+  }
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 300;
+    color: rgba(245,240,232,0.7);
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.7;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.6s forwards;
+  }
+  .hero-badges {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.7s forwards;
+  }
+  .badge {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--teal-light);
+    background: rgba(26,155,138,0.12);
+    border: 1px solid rgba(26,155,138,0.3);
+    padding: 0.4rem 1rem;
+  }
+  .hero-btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.9s forwards;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(201,168,76,0.3);
+  }
+  .btn-outline {
+    background: transparent;
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    border: 1px solid rgba(245,240,232,0.3);
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+  .btn-outline:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+  .hero-scroll {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(245,240,232,0.4);
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    animation: fadeUp 1s ease 1.5s forwards;
+    opacity: 0;
+  }
+  .scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, rgba(201,168,76,0.6), transparent);
+    animation: scrollPulse 2s ease infinite;
+  }
+  /* ── SECTION STYLES ── */
+  section { padding: 7rem 2rem; }
+  .section-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .section-label::before {
+    content: '';
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
+  }
+  .section-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--navy);
+    margin-bottom: 1.2rem;
+  }
+  .section-title.light { color: var(--cream); }
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  /* ── MISSION ── */
+  #mission {
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+  #mission::before {
+    content: 'CF';
+    position: absolute;
+    right: -2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Cinzel', serif;
+    font-size: 20rem;
+    font-weight: 900;
+    color: rgba(201,168,76,0.04);
+    pointer-events: none;
+    line-height: 1;
+  }
+  .mission-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+  .mission-text p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 300;
+    line-height: 1.9;
+    color: var(--text-mid);
+    margin-bottom: 2rem;
+  }
+  .mission-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--gold);
+  }
+  .stat-box {
+    background: var(--navy);
+    padding: 2.5rem 2rem;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Cinzel', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(245,240,232,0.5);
+  }
+  /* ── FOUNDER ── */
+  #founder {
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+  }
+  #founder::after {
+    content: '';
+    position: absolute;
+    right: 0; top: 0; bottom: 0;
+    width: 45%;
+    background: linear-gradient(to left, rgba(26,155,138,0.06), transparent);
+    pointer-events: none;
+  }
+  .founder-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .founder-img-wrap {
+    position: relative;
+  }
+  .founder-img-frame {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+  }
+  .founder-img-frame::before {
+    content: '';
+    position: absolute;
+    top: -15px; left: -15px;
+    right: 15px; bottom: 15px;
+    border: 2px solid var(--gold);
+    opacity: 0.4;
+    z-index: 0;
+  }
+  .founder-img-frame::after {
+    content: '';
+    position: absolute;
+    bottom: -15px; right: -15px;
+    top: 15px; left: 15px;
+    border: 1px solid var(--teal);
+    opacity: 0.3;
+    z-index: 0;
+  }
+  .founder-img-placeholder {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, var(--navy-mid), var(--navy-light));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  /* ===== NOTE FROM CLAUDE: ===== */
+  /* The original HTML pasted from Gmail was TRUNCATED mid-base64-image-data. */
+  /* The two large base64-encoded PNG logos (used in the <nav> and #hero) and the */
+  /* base64 JPEG founder photo could not be preserved in full because the source */
+  /* paste was cut off by Gmail's UI ("Press tab to insert..."). */
+  /* */
+  /* What's preserved below is the structural HTML skeleton from JJ's paste. */
+  /* The two image src attributes in <nav> and #hero, and the founder image, */
+  /* will need to be re-pasted from the original cisco-fran.html file. */
+  /* ============================ */
+
+</style>
+</head>
+<body>
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo" style="gap:0.4rem;">
+    <img src="./logo.png" alt="Cisco Fran LLC Logo" style="height:52px;width:auto;display:block;"/>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#mission">Mission</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#founder">About</a></li>
+    <li><a href="#community">Community</a></li>
+    <li><a href="#press">In The News</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+  </ul>
+</nav>
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div style="margin-bottom:1.5rem;opacity:0;animation:fadeUp 0.8s ease 0.1s forwards;">
+      <img src="data:image/png;base64,TRUNCATED_LOGO_BASE64_PNG" alt="Cisco Fran LLC" style="height:130px;width:auto;margin:0 auto;display:block;filter:drop-shadow(0 4px 20px rgba(201,168,76,0.3));"/>
+    </div>
+    <div class="hero-eyebrow">Veteran-Led · Pattaya, Thailand · Est. 2021</div>
+    <h1 class="hero-title">Relocate to<br/><em>Thailand</em><br/>With Confidence</h1>
+    <p class="hero-subtitle">Honest guidance, real local knowledge, and hands-on support — from someone who's already made the move and never looked back.</p>
+    <div class="hero-badges">
+      <div class="badge">✦ Retired U.S. Navy Chief</div>
+      <div class="badge">✦ Based in Pattaya Since 2021</div>
+      <div class="badge">✦ 300+ Community Members</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#services" class="btn-primary">View Services</a>
+      <a href="#contact" class="btn-outline">Book a Consultation</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+<!-- MISSION -->
+<section id="mission">
+  <div class="container">
+    <div class="mission-inner">
+      <div class="mission-text reveal">
+        <div class="section-label">Our Mission</div>
+        <h2 class="section-title">Built for People<br/>Starting Over Right</h2>
+        <p>Cisco Fran Relocation was created to help individuals and families relocate to Thailand smoothly, safely, and successfully. We provide honest guidance, real local knowledge, and hands-on support — so you avoid costly mistakes and transition into your new life with confidence.</p>
+        <p>Named in honor of Francisco Cuffey — brother, inspiration, and the reason this mission matters.</p>
+        <a href="#contact" class="btn-primary">Start Your Journey</a>
+      </div>
+      <div class="mission-stats reveal">
+        <div class="services-grid" style="grid-template-columns:1fr 1fr; margin-bottom:2px;">
+          <div class="stat-box">
+            <div class="stat-num">22</div>
+            <div class="stat-label">Years Navy Service</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">19</div>
+            <div class="stat-label">Years Contracting</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">300+</div>
+            <div class="stat-label">Community Members</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">180+</div>
+            <div class="stat-label">Dinners Hosted</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FOUNDER -->
+<section id="founder">
+  <div class="container">
+    <div class="founder-inner">
+      <div class="founder-img-wrap reveal">
+        <div class="founder-img-frame">
+          <img src="data:image/jpeg;base64,TRUNCATED_FOUNDER_PHOTO_BASE64_JPEG" alt="Founder photo"/>
+          <!-- Original paste from Gmail was cut off here mid-base64. -->
+        </div>
+      </div>
+      <!-- The rest of the #founder section content and all sections after it -->
+      <!-- (services, community, testimonials, partner, faq, contact, footer) -->
+      <!-- were NOT included in the truncated paste. -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== END OF TRUNCATED PASTE ===== -->
+<!-- Original Gmail UI tail (not HTML, just visible text from the email view): -->
+<!--   cisco-fran.html -->
+<!--   Displaying cisco-fran.html. -->
+<!--   rcuffey@netscape.net. Press tab to insert. -->
+
+</body>
+</html>
